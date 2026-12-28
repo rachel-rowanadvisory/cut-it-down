@@ -1,4 +1,4 @@
-<a href="https://rachel-rowanadvisory.github.io/cut-it-down/"><img src="picture.svg" width="100%" alt="Cut it down"></a>
+<a href="https://rachel-rowanadvisory.github.io/cut-it-down/"><img src="picture.svg" width="100%" alt="Open Cut it down. A paragraph shrinks to four words in growing type."></a>
 
 # Cut it down
 
@@ -14,6 +14,10 @@ A room cuts a text until only the idea is left.
 
 Open `index.html` in a browser and it runs.
 
+Before publishing, check the title, author, canonical URL, preview image and links. Replace the originals with your own where applicable. Keep the licence notices.
+
 ## Whose it is
 
-Made by Rachel McBride at Rowan Studio. The code is yours to use under the MIT licence.
+Made by [Rachel McBride](https://github.com/rachel-rowanadvisory) at Rowan Studio. The code is yours to use under the MIT licence.
+
+[All six forms](https://github.com/rachel-rowanadvisory) · [Rowan Advisory](https://rowanadvisory.co.nz/)
